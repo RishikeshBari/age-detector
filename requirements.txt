@@ -1,0 +1,4 @@
+opencv-python-headless==4.8.1.78
+gradio==4.16.0
+numpy==1.24.3
+Pillow==10.1.0
